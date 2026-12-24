@@ -1,17 +1,69 @@
-Copyright (c) 2026 Homebax Studios (see AUTHORS.md).
+HBS LICENSE (HBSL)
+Version 1.0
+Copyright (c) 2026 Homebax Studios
+Author and creator: Ondřej Jurašík
 
-All rights reserved.
+1. DEFINITIONS
 
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to use, copy, modify, merge, publish, and distribute copies of the Software for non-commercial purposes, subject to the following conditions:
+"Software" means the source code, application, or other software project distributed with this license.
+"Original Work" means the Software as first published by its original author.
+"Modified Work" means any copy or derivative version of the Software that has been changed.
+" You" means any person or organization using, copying, modifying, or distributing the Software.
 
-1. The original copyright notice and this permission notice must be included in all copies or substantial portions of the Software.
+2. PERMISSION
 
-2. Any modifications, changes, or derivative works must clearly indicate that changes have been made and must not misrepresent the original author.
+Subject to the conditions below, permission is granted to any person to:
+- use the Software for personal, educational, and other non-commercial purposes;
+- view, copy, and modify the source code;
+- create and distribute Modified Works;
+- share unmodified copies of the Software.
 
-3. The original author, Homebax Studios, must be appropriately credited in all redistributed copies and derivative works.
+These permissions are granted worldwide, without charge, and are non-exclusive.
 
-4. Commercial use, commercial distribution, sublicensing for commercial purposes, and selling the Software or modified versions of the Software are strictly prohibited without prior written permission from Homebax Studios.
+3. ATTRIBUTION
 
-5. This license does not grant permission to use the Homebax Studios name, trademarks, or branding for endorsement or promotion without prior written permission.
+When you copy, modify, or redistribute the Software or a Modified Work, you must:
+- retain this license and all existing copyright and author notices;
+- clearly credit Homebax Studios and Ondřej Jurašík as the original creator/author;
+- identify yourself or the people responsible for your modifications;
+- provide a clear list or description of the changes you made.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR THE USE OF THE SOFTWARE.
+Do not claim that you created the Original Work.
+
+4. SAME-LICENSE REQUIREMENT
+
+Every copy and Modified Work that you distribute must be licensed under this exact HBS License (HBSL), Version 1.0.
+You must include the complete, unmodified text of this LICENSE file with every distributed copy or Modified Work.
+You may add your own copyright notice for your contributions, but you may not remove or replace the original notices or change the license applying to the Original Work.
+
+5. NO SALE OR PAID DISTRIBUTION
+
+You may not sell, rent, lease, or otherwise distribute the Software or a Modified Work in exchange for payment.
+You may not place the Software or a Modified Work behind a paywall, require payment to download or access it, or bundle it into a product whose sale includes the Software or Modified Work as a paid component.
+
+This restriction does not prohibit distributing the Software free of charge. It also does not automatically grant rights to use Homebax Studios' or any third party's trademarks, branding, or logos.
+
+6. THIRD-PARTY MATERIAL
+
+This license applies only to material that the licensor is entitled to license under HBSL.
+Third-party libraries, assets, fonts, models, and other components remain subject to their own licenses and terms. You are responsible for checking and complying with those terms.
+
+7. NO TRADEMARK LICENSE
+
+No permission is granted to use the names, logos, trademarks, or branding of Homebax Studios or its projects in a way that suggests endorsement, official status, or affiliation.
+You may make factual attribution as required by this license.
+
+8. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHORS OR COPYRIGHT HOLDERS SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
+
+9. TERMINATION
+
+If you fail to comply with this license, the permissions granted to you terminate automatically. They may be reinstated if the violation is corrected, to the extent permitted by applicable law.
+
+10. GOVERNING LAW
+
+This license does not select a governing law or limit any rights that cannot legally be excluded. Mandatory laws applicable to you may still apply.
+
+END OF HBS LICENSE (HBSL) VERSION 1.0
